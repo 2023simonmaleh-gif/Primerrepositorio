@@ -3,134 +3,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Finanzas Claras | Educación Financiera</title>
+    <title>Flow Deportes | Fútbol en Vivo</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Barra de navegación -->
-    <nav class="navbar">
+    <!-- Barra de navegación superior -->
+    <header class="navbar">
         <div class="contenedor nav-contenido">
-            <a href="#" class="logo">📈 Finanzas<span>Claras</span></a>
-            <ul class="nav-links">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#pilares">Pilares</a></li>
-                <li><a href="#regla">Regla 50/30/20</a></li>
-                <li><a href="#consejos">Consejos</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Sección principal (Hero) -->
-    <header id="inicio" class="hero">
-        <div class="contenedor hero-contenido">
-            <span class="etiqueta">Educación Financiera</span>
-            <h1>Aprendé a organizar tu dinero de forma simple e inteligente</h1>
-            <p>Guías prácticas, conceptos clave y hábitos saludables para mejorar tu relación con el ahorro y las inversiones desde cero.</p>
-            <a href="#pilares" class="btn-principal">Explorar Guías</a>
+            <div class="nav-izquierda">
+                <a href="#" class="logo">flow<span>deportes</span></a>
+                <nav class="nav-links">
+                    <a href="#en-vivo" class="activo">En Vivo</a>
+                    <a href="#canales">Canales TV</a>
+                    <a href="#partidos">Partidos Hoy</a>
+                    <a href="#resumenes">Resúmenes</a>
+                </nav>
+            </div>
+            <div class="nav-derecha">
+                <span class="badge-pack">Pack Fútbol Activo</span>
+                <div class="avatar-usuario">U</div>
+            </div>
         </div>
     </header>
 
-    <!-- Sección de los 3 pilares -->
-    <section id="pilares" class="seccion">
+    <!-- Reproductor principal destacado (Hero Player) -->
+    <main id="en-vivo" class="reproductor-seccion">
         <div class="contenedor">
-            <div class="titulo-seccion">
-                <h2>Los 3 Pilares de las Finanzas Personales</h2>
-                <p>Bases fundamentales para construir estabilidad económica a largo plazo.</p>
-            </div>
-
-            <div class="grid-pilares">
-                <article class="tarjeta-pilar">
-                    <div class="icono">📊</div>
-                    <h3>1. Presupuesto Mensual</h3>
-                    <p>Conocer exactamente cuánto entra y en qué se gasta cada peso es el primer paso para tomar el control sin privarte de lo que disfrutás.</p>
-                </article>
-
-                <article class="tarjeta-pilar">
-                    <div class="icono">🛡️</div>
-                    <h3>2. Fondo de Emergencia</h3>
-                    <p>Un respaldo equivalente a entre 3 y 6 meses de gastos básicos te protege frente a imprevistos sin necesidad de endeudarte.</p>
-                </article>
-
-                <article class="tarjeta-pilar">
-                    <div class="icono">🌱</div>
-                    <h3>3. Inversión Básica</h3>
-                    <p>Hacer que tus ahorros trabajen mediante instrumentos acordes a tu perfil evita que la inflación reduzca tu poder de compra.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Sección educativa: Regla 50/30/20 -->
-    <section id="regla" class="seccion fondo-alternativo">
-        <div class="contenedor regla-grid">
-            <div class="regla-texto">
-                <span class="etiqueta-secundaria">Método práctico</span>
-                <h2>¿Cómo funciona la Regla 50 / 30 / 20?</h2>
-                <p>Es una guía sencilla para dividir tus ingresos mensuales de manera equilibrada sin tener que llevar cuentas complejas todos los días.</p>
-            </div>
-
-            <div class="regla-bloques">
-                <div class="bloque-porcentaje">
-                    <span class="porcentaje">50%</span>
-                    <div>
-                        <h4>Necesidades Básicas</h4>
-                        <p>Vivienda, alimentación, servicios, transporte y salud.</p>
-                    </div>
+            <div class="pantalla-video">
+                <div class="overlay-superior">
+                    <span class="etiqueta-vivo">● EN VIVO</span>
+                    <span class="canal-actual">ESPN Premium HD • Fecha 24</span>
                 </div>
 
-                <div class="bloque-porcentaje">
-                    <span class="porcentaje">30%</span>
-                    <div>
-                        <h4>Deseos y Estilo de Vida</h4>
-                        <p>Salidas, entretenimiento, suscripciones, ropa y hobbies.</p>
+                <!-- Simulación visual de transmisión -->
+                <div class="cancha-preview">
+                    <div class="marcador-flotante">
+                        <span class="equipo">BOC</span>
+                        <span class="goles">1 - 1</span>
+                        <span class="equipo">RIV</span>
+                        <span class="minuto">68' ST</span>
                     </div>
+                    <button type="button" class="btn-play-central" title="Reproducir transmisión">▶</button>
+                    <p class="texto-estado">Hacé clic para iniciar la transmisión en alta definición</p>
                 </div>
 
-                <div class="bloque-porcentaje">
-                    <span class="porcentaje">20%</span>
-                    <div>
-                        <h4>Ahorro e Inversión</h4>
-                        <p>Fondo de emergencia, metas futuras y pago anticipado de deudas.</p>
+                <!-- Barra de controles del reproductor -->
+                <div class="controles-player">
+                    <div class="controles-izq">
+                        <span>⏯</span>
+                        <span>🔊</span>
+                        <span class="tiempo-vivo">DIRECTO</span>
                     </div>
+                    <div class="controles-der">
+                        <span class="calidad-badge">1080p HD</span>
+                        <span>⛶</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-partido-principal">
+                <div>
+                    <h1>Superclásico: Boca Juniors vs. River Plate</h1>
+                    <p>Liga Profesional de Fútbol • Estadio Alberto J. Armando • Relatos y comentarios en vivo.</p>
+                </div>
+                <div class="acciones-partido">
+                    <a href="#canales" class="btn-secundario">Cambiar cámara</a>
+                    <a href="#partidos" class="btn-primario">Ver grilla completa</a>
                 </div>
             </div>
         </div>
-    </section>
+    </main>
 
-    <!-- Sección de consejos rápidos -->
-    <section id="consejos" class="seccion">
+    <!-- Grilla de canales deportivos -->
+    <section id="canales" class="seccion">
         <div class="contenedor">
-            <div class="titulo-seccion">
-                <h2>Hábitos Financieros Saludables</h2>
-                <p>Pequeñas decisiones diarias que generan un gran impacto con el tiempo.</p>
+            <div class="encabezado-seccion">
+                <h2>Canales de Deportes en Vivo</h2>
+                <span>Señales disponibles en tu plan</span>
             </div>
 
-            <div class="grid-consejos">
-                <div class="item-consejo">
-                    <h4>💡 Pagate a vos mismo primero</h4>
-                    <p>Separá el porcentaje de ahorro apenas cobrás, en lugar de esperar a ver si sobra dinero a fin de mes.</p>
+            <div class="grid-canales">
+                <article class="tarjeta-canal activa">
+                    <div class="canal-logo">ESPN Premium</div>
+                    <div class="canal-info">
+                        <span class="vivo-mini">● AHORA</span>
+                        <h3>Boca vs. River</h3>
+                        <p>Fútbol Argentino</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-canal">
+                    <div class="canal-logo tnt">TNT Sports</div>
+                    <div class="canal-info">
+                        <span class="vivo-mini">● AHORA</span>
+                        <h3>Racing vs. Independiente</h3>
+                        <p>Previa en vivo</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-canal">
+                    <div class="canal-logo tyc">TyC Sports</div>
+                    <div class="canal-info">
+                        <span class="vivo-mini">● AHORA</span>
+                        <h3>Sportia</h3>
+                        <p>Noticias y análisis</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-canal">
+                    <div class="canal-logo espn">ESPN 2</div>
+                    <div class="canal-info">
+                        <span class="vivo-mini">● AHORA</span>
+                        <h3>UEFA Champions League</h3>
+                        <p>Resumen de la fecha</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agenda de próximos partidos -->
+    <section id="partidos" class="seccion">
+        <div class="contenedor">
+            <div class="encabezado-seccion">
+                <h2>Agenda de Partidos de Hoy</h2>
+                <span>Horarios de Argentina</span>
+            </div>
+
+            <div class="grid-partidos">
+                <div class="tarjeta-partido">
+                    <div class="partido-header">
+                        <span class="torneo">Liga Profesional</span>
+                        <span class="hora vivo">EN JUEGO</span>
+                    </div>
+                    <div class="equipos-lista">
+                        <div class="fila-equipo"><span>🔵🟡 Boca Juniors</span><strong>1</strong></div>
+                        <div class="fila-equipo"><span>⚪🔴 River Plate</span><strong>1</strong></div>
+                    </div>
+                    <div class="partido-footer">Canal 604 • ESPN Premium</div>
                 </div>
-                <div class="item-consejo">
-                    <h4>⏳ Aplicá la regla de las 48 horas</h4>
-                    <p>Antes de hacer una compra impulsiva no esencial, esperá dos días para evaluar si realmente la necesitás.</p>
+
+                <div class="tarjeta-partido">
+                    <div class="partido-header">
+                        <span class="torneo">Liga Profesional</span>
+                        <span class="hora">21:30 hs</span>
+                    </div>
+                    <div class="equipos-lista">
+                        <div class="fila-equipo"><span>🔵⚪ Racing Club</span><strong>-</strong></div>
+                        <div class="fila-equipo"><span>🔴⚪ Independiente</span><strong>-</strong></div>
+                    </div>
+                    <div class="partido-footer">Canal 603 • TNT Sports</div>
                 </div>
-                <div class="item-consejo">
-                    <h4>💳 Cuidá el uso del crédito</h4>
-                    <p>Usá las tarjetas como medio de pago planificado y evitá financiar gastos cotidianos con intereses altos.</p>
-                </div>
-                <div class="item-consejo">
-                    <h4>📚 Invertí en tu conocimiento</h4>
-                    <p>Antes de colocar dinero en cualquier activo financiero, asegurate de entender cómo funciona y qué riesgos tiene.</p>
+
+                <div class="tarjeta-partido">
+                    <div class="partido-header">
+                        <span class="torneo">Copa Libertadores</span>
+                        <span class="hora">23:00 hs</span>
+                    </div>
+                    <div class="equipos-lista">
+                        <div class="fila-equipo"><span>🔴⚫ Flamengo</span><strong>-</strong></div>
+                        <div class="fila-equipo"><span>🟡⚫ Peñarol</span><strong>-</strong></div>
+                    </div>
+                    <div class="partido-footer">Canal 621 • Fox Sports</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Pie de página -->
+    <!-- Footer -->
     <footer class="footer">
         <div class="contenedor footer-contenido">
-            <p><strong>FinanzasClaras</strong> — Portal informativo sobre educación financiera.</p>
-            <small>Contenido educativo e ilustrativo.</small>
+            <p class="logo">flow<span>deportes</span></p>
+            <small>Plataforma de televisión y streaming deportivo en vivo. Interfaz de demostración.</small>
         </div>
     </footer>
 </body>
