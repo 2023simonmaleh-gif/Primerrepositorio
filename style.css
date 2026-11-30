@@ -1,0 +1,233 @@
+:root {
+    --fondo-pagina: #eef2f6;
+    --tarjeta-bg: #ffffff;
+    --borde-suave: #cbd5e1;
+    --acento-principal: #2563eb;
+    --acento-hover: #1d4ed8;
+    --verde-ingreso: #16a34a;
+    --verde-fondo: #dcfce7;
+    --rojo-gasto: #dc2626;
+    --rojo-fondo: #fee2e2;
+    --texto-principal: #0f172a;
+    --texto-secundario: #64748b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff 0%, var(--fondo-pagina) 100%);
+    color: var(--texto-principal);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contenedor-finanzas {
+    width: 100%;
+    max-width: 520px;
+    background-color: var(--tarjeta-bg);
+    border: 1px solid var(--borde-suave);
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+}
+
+.header-finanzas {
+    background: linear-gradient(135deg, #1e40af, var(--acento-principal));
+    color: #ffffff;
+    padding: 22px 20px;
+    text-align: center;
+}
+
+.header-finanzas h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.header-finanzas p {
+    font-size: 0.85rem;
+    color: #dbeafe;
+    margin-top: 4px;
+}
+
+/* Tarjetas de resumen */
+.resumen-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 20px 20px 10px;
+}
+
+.tarjeta-resumen {
+    padding: 14px 10px;
+    border-radius: 14px;
+    text-align: center;
+    border: 1px solid var(--borde-suave);
+}
+
+.tarjeta-resumen span {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.tarjeta-resumen p {
+    font-size: 1.05rem;
+    font-weight: 800;
+    word-break: break-word;
+}
+
+.tarjeta-resumen.ingreso {
+    background-color: var(--verde-fondo);
+    border-color: #86efac;
+    color: var(--verde-ingreso);
+}
+
+.tarjeta-resumen.gasto {
+    background-color: var(--rojo-fondo);
+    border-color: #fca5a5;
+    color: var(--rojo-gasto);
+}
+
+.tarjeta-resumen.balance {
+    background-color: #eff6ff;
+    border-color: #93c5fd;
+    color: var(--acento-principal);
+}
+
+/* Formulario */
+.formulario-seccion {
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-bottom: 1px solid var(--borde-suave);
+}
+
+.fila-doble {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--texto-secundario);
+    text-transform: uppercase;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px 12px;
+    border-radius: 10px;
+    border: 2px solid var(--borde-suave);
+    background-color: #f8fafc;
+    color: var(--texto-principal);
+    font-size: 0.95rem;
+    font-weight: 600;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--acento-principal);
+    background-color: #ffffff;
+}
+
+.btn-principal {
+    background-color: var(--acento-principal);
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    cursor: pointer;
+    margin-top: 4px;
+    transition: background-color 0.2s, transform 0.15s;
+}
+
+.btn-principal:hover {
+    background-color: var(--acento-hover);
+    transform: translateY(-2px);
+}
+
+/* Historial */
+.historial-seccion {
+    padding: 18px 20px 24px;
+}
+
+.historial-seccion h2 {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--texto-secundario);
+    margin-bottom: 12px;
+}
+
+.lista-movimientos {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.item-movimiento {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background-color: #f8fafc;
+    border-left: 5px solid var(--borde-suave);
+    font-size: 0.92rem;
+}
+
+.item-movimiento.ingreso {
+    border-left-color: var(--verde-ingreso);
+}
+
+.item-movimiento.gasto {
+    border-left-color: var(--rojo-gasto);
+}
+
+.item-desc {
+    font-weight: 700;
+}
+
+.item-monto.ingreso {
+    color: var(--verde-ingreso);
+    font-weight: 800;
+}
+
+.item-monto.gasto {
+    color: var(--rojo-gasto);
+    font-weight: 800;
+}
+
+@media (max-width: 480px) {
+    .resumen-grid,
+    .fila-doble {
+        grid-template-columns: 1fr;
+    }
+}
