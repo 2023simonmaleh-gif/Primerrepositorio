@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Finanzas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="contenedor-finanzas">
+        <header class="header-finanzas">
+            <h1>💰 Gestor de Finanzas</h1>
+            <p>Control simple de ingresos y gastos</p>
+        </header>
+
+        <!-- Tarjetas de resumen -->
+        <section class="resumen-grid">
+            <div class="tarjeta-resumen ingreso">
+                <span>Ingresos</span>
+                <p>$1.200,00</p>
+            </div>
+            <div class="tarjeta-resumen gasto">
+                <span>Gastos</span>
+                <p>$750,00</p>
+            </div>
+            <div class="tarjeta-resumen balance">
+                <span>Balance Total</span>
+                <p>$450,00</p>
+            </div>
+        </section>
+
+        <!-- Formulario de ingreso -->
+        <form class="formulario-seccion">
+            <div class="campo-grupo">
+                <label for="descripcion">Descripción</label>
+                <input type="text" id="descripcion" placeholder="Ej: Sueldo, Supermercado..." required>
+            </div>
+
+            <div class="fila-doble">
+                <div class="campo-grupo">
+                    <label for="monto">Monto ($)</label>
+                    <input type="number" id="monto" placeholder="Ej: 1500" min="0" step="any" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="tipo">Tipo</label>
+                    <select id="tipo">
+                        <option value="ingreso">➕ Ingreso</option>
+                        <option value="gasto">➖ Gasto</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-principal">AGREGAR MOVIMIENTO</button>
+        </form>
+
+        <!-- Historial de movimientos de ejemplo -->
+        <section class="historial-seccion">
+            <h2>Historial de Movimientos</h2>
+            <ul class="lista-movimientos">
+                <li class="item-movimiento gasto">
+                    <div class="item-info">
+                        <span class="item-desc">Supermercado</span>
+                    </div>
+                    <span class="item-monto gasto">-$750,00</span>
+                </li>
+                <li class="item-movimiento ingreso">
+                    <div class="item-info">
+                        <span class="item-desc">Salario</span>
+                    </div>
+                    <span class="item-monto ingreso">+$1.200,00</span>
+                </li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
